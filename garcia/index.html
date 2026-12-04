@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Coaching Plan for Enrique Garcia | Esteban Baez</title>
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Private coaching proposal for Enrique Garcia. Same house style as estebanbaez.com: black, gold, red.
+   Flow: headline, proof, the gap, how we work, first 90 days, the plan, how it works, FAQ, final CTA. No client revenue figures on this page. */
+:root{
+  --black:#000; --panel:#141414; --line:#2a2a2a;
+  --gold:#ffcc00; --red:#cc0000; --white:#fff; --gray:#9a9a9a; --soft:#ddd;
+  --display:"Black Han Sans", Impact, "Arial Black", sans-serif;
+  --body:"Work Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--black);color:var(--white);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.wrap{max-width:1000px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;margin:0;letter-spacing:.5px;text-wrap:balance}
+p{margin:0}
+.gold{color:var(--gold)}
+.red{color:var(--red)}
+.label{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:500}
+.badge{display:inline-block;background:var(--red);color:var(--white);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:3px;width:max-content;max-width:100%}
+
+/* Top bar */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.top img{display:block;height:56px;width:auto;max-width:60vw}
+.top .for{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
+
+/* Hero + video */
+.hero{padding-block:48px 40px;display:grid;gap:22px;text-align:center;justify-items:center}
+.hero h1{font-size:clamp(36px,6vw,66px);text-transform:uppercase;max-width:16ch}
+.hero .sub{color:var(--soft);font-size:19px;max-width:58ch}
+.video{width:100%;max-width:860px;aspect-ratio:16/9;border:2px solid var(--gold);border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 0 60px rgba(255,204,0,.12)}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.video-note{font-family:var(--mono);font-size:13px;color:var(--gray)}
+
+/* Buttons */
+.cta{display:inline-flex;justify-content:center;align-items:center;gap:10px;background:var(--gold);color:var(--black);font-family:var(--display);font-size:20px;letter-spacing:1px;text-decoration:none;padding:17px 30px;border-radius:4px;transition:transform .15s ease, box-shadow .15s ease;text-align:center}
+.cta:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(255,204,0,.25)}
+.cta:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.cta[aria-disabled="true"]{opacity:.55;pointer-events:none}
+.cta-meta{font-size:14px;color:var(--gray)}
+.cta-block{display:grid;gap:10px;justify-items:center}
+
+/* Proof strip */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}
+.stat{padding:26px 16px;text-align:center;display:grid;gap:4px;min-width:0}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat b{font-family:var(--display);font-weight:400;font-size:clamp(34px,5vw,48px);color:var(--gold);line-height:1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--gray);font-size:14.5px}
+.proof-note{color:var(--gray);font-size:13px;text-align:center;padding-top:10px}
+
+/* Sections */
+section{padding-block:64px;border-bottom:1px solid var(--line);display:grid;gap:24px}
+.sec-head{display:grid;gap:12px;max-width:720px}
+.sec-head h2{font-size:clamp(30px,4.6vw,46px);text-transform:uppercase}
+.sec-head p{color:var(--soft);font-size:18px}
+.letter{display:grid;gap:16px;max-width:680px;color:var(--soft);font-size:18px}
+.letter strong{color:var(--white)}
+
+/* Sessions timeline */
+.sessions{display:grid;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.session{display:grid;grid-template-columns:96px 1fr;gap:20px;padding:24px;background:var(--panel)}
+.session + .session{border-top:1px solid var(--line)}
+.session .num{font-family:var(--display);font-size:44px;line-height:1;color:var(--gold)}
+.session .num small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--gray);text-transform:uppercase;margin-top:6px}
+.session > div{min-width:0;display:grid;gap:8px}
+.session h3{font-size:24px;text-transform:uppercase}
+.session p{color:var(--soft);font-size:16px}
+.session ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.session li{font-family:var(--mono);font-size:12.5px;color:var(--gold);border:1px solid #3a3200;background:#1a1600;border-radius:999px;padding:3px 10px}
+.session .out{font-size:15px;color:var(--white)}
+.session .out::before{content:"→ ";color:var(--red)}
+
+/* DRIA mini card */
+.dria{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.dria div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:4px;min-width:0}
+.dria b{font-family:var(--display);font-weight:400;font-size:34px;color:var(--gold);line-height:1}
+.dria span{font-size:14px;color:var(--soft)}
+
+/* Offer stack */
+.offer{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.offer > *{min-width:0}
+.stack{background:var(--panel);border:2px solid var(--gold);border-radius:8px;padding:28px;display:grid;gap:14px;box-shadow:0 0 50px rgba(255,204,0,.1);position:relative}
+.stack .tag{position:absolute;top:-14px;left:24px;background:var(--red);color:var(--white);font-family:var(--display);font-size:15px;letter-spacing:1px;padding:4px 12px;border-radius:3px}
+.stack h3{font-size:28px;text-transform:uppercase;color:var(--gold)}
+.rows{display:grid;gap:0}
+.rows div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.rows div span:last-child{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.rows .strike span:last-child{text-decoration:line-through;color:var(--gray)}
+.rows .free span:last-child{color:var(--gold);font-weight:600}
+.price-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-top:6px}
+.price-line b{font-family:var(--display);font-weight:400;font-size:58px;line-height:1;font-variant-numeric:tabular-nums}
+.price-line span{color:var(--gray)}
+.split{font-family:var(--mono);font-size:14px;color:var(--gold)}
+.side{display:grid;gap:18px}
+.side .box{border:1px solid var(--line);border-radius:8px;padding:22px;display:grid;gap:8px}
+.side h4{margin:0;font-family:var(--display);font-weight:400;font-size:20px;text-transform:uppercase;letter-spacing:.5px}
+.side p{color:var(--soft);font-size:15.5px}
+.expire{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13.5px;color:var(--white);background:#1a0000;border:1px solid #4a0000;border-radius:6px;padding:12px 14px}
+.expire b{color:var(--red);font-weight:500}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;display:grid;gap:8px;align-content:start;min-width:0}
+.step::before{counter-increment:s;content:"Step " counter(s);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.step h3{font-size:20px;text-transform:uppercase}
+.step p{color:var(--soft);font-size:15px}
+.step a{color:var(--gold)}
+
+/* Takeaways */
+.keeps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 24px;margin:0;padding:0;list-style:none}
+.keeps li{padding-left:26px;position:relative;color:var(--soft)}
+.keeps li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:10px;max-width:780px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-family:var(--display);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft);padding-top:10px;font-size:16px}
+
+/* Final */
+.final{text-align:center;justify-items:center;border-bottom:0}
+.final h2{font-size:clamp(32px,5vw,54px);text-transform:uppercase;max-width:18ch}
+.final p{color:var(--soft);max-width:56ch;font-size:18px}
+.ps{max-width:640px;text-align:left;color:var(--soft);font-size:16px;border-top:1px solid var(--line);padding-top:24px;display:grid;gap:10px}
+.ps b{color:var(--white)}
+footer{color:var(--gray);font-size:13px;padding-block:24px 48px;text-align:center}
+
+@media (max-width:860px){
+  .offer{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .keeps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .stats{grid-template-columns:1fr}
+  .stat + .stat{border-left:0;border-top:1px solid var(--line)}
+  .session{grid-template-columns:1fr;gap:10px}
+  .dria{grid-template-columns:1fr 1fr}
+  .steps,.keeps{grid-template-columns:1fr}
+  .cta{width:100%;font-size:18px;padding:16px 18px}
+  .price-line b{font-size:48px}
+}
+@media (prefers-reduced-motion: reduce){.cta{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a href="/"><img src="/eb-logo-wide.jpg" alt="Esteban Baez Coaching Dojo" width="720" height="252"></a>
+    <span class="for">Private proposal · Enrique Garcia</span>
+  </header>
+
+  <div class="hero">
+    <span class="badge">Your 2027 coaching plan</span>
+    <h1>Enrique, let's take your dojo to <span class="gold">100 students.</span></h1>
+    <p class="sub">You already know the plays. Bring a Friend days, school outreach, fast follow-up. My job is to turn them into a weekly rhythm you actually run, and to hold you to it.</p>
+    <div class="video" id="video" hidden></div>
+    <div class="cta-block">
+      <a class="cta pay" href="#">Lock in your spot: $1,000 →</a>
+      <span class="cta-meta">First month · Due by December 15 · Secure checkout by Stripe</span>
+    </div>
+  </div>
+
+  <div class="stats" aria-label="Track record">
+    <div class="stat"><b>3,100+</b><span>sales calls booked on my calendar</span></div>
+    <div class="stat"><b>850+</b><span>deals I closed myself</span></div>
+    <div class="stat"><b>41%</b><span>close rate on qualified calls, Apr to Oct 2026</span></div>
+  </div>
+  <p class="proof-note">Counted from my own calendar and recorded calls since 2022.</p>
+
+  <section>
+    <div class="sec-head">
+      <span class="label">What I heard</span>
+      <h2>You don't need more ideas. <span class="gold">You need a rhythm.</span></h2>
+    </div>
+    <div class="letter">
+      <p>When we talked, one thing was clear. You know what works. You've seen it work. But when you're teaching classes, running the front desk and putting out fires, the plays that grow the school never make it onto the calendar.</p>
+      <p>That's not a discipline problem. It's survival mode. And survival mode is what keeps a great school stuck at the same number of students year after year.</p>
+      <p><strong>So we're not starting with a new strategy. We're starting with a system</strong>: a clear plan, a few weekly numbers, three priorities at a time, and a weekly meeting that keeps everything moving, even on your busiest week.</p>
+      <p>Your goal is 100 students and a franchise-ready school. Here's how we get there.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <span class="label">How we work together</span>
+      <h2>Four pillars. <span class="gold">One plan.</span></h2>
+    </div>
+    <div class="sessions">
+      <article class="session">
+        <div class="num">01<small>Rhythm</small></div>
+        <div>
+          <h3>Win the quarter</h3>
+          <p>A 1-year goal, a 90-day win, three priorities with owners and dates, and a weekly scorecard. I run your first weekly team meetings with you, then hand them over.</p>
+          <ul><li>90-day priorities</li><li>Weekly scorecard</li><li>Weekly team meeting</li></ul>
+          <p class="out">The important stuff gets done every week, not "someday."</p>
+        </div>
+      </article>
+      <article class="session">
+        <div class="num">02<small>Sales</small></div>
+        <div>
+          <h3>Turn more trials into members</h3>
+          <p>We tighten the conversation that happens after a trial class: how you find what the family really wants, handle "we need to think about it," and ask for the enrollment.</p>
+          <ul><li>Trial conversation</li><li>Objections</li><li>Pricing and upgrades</li></ul>
+          <p class="out">More students from the leads you already get.</p>
+        </div>
+      </article>
+      <article class="session">
+        <div class="num">03<small>AI</small></div>
+        <div>
+          <h3>Let AI do the follow-up</h3>
+          <p>Every new lead gets a reply within 5 minutes and a follow-up sequence drafted in your voice. We also use AI to cut down the admin and bookkeeping that eats your week.</p>
+          <ul><li>5-minute response</li><li>AI follow-up</li><li>Less admin</li></ul>
+          <p class="out">No lead goes cold because you were on the mat.</p>
+        </div>
+      </article>
+      <article class="session">
+        <div class="num">04<small>You</small></div>
+        <div>
+          <h3>Get out of survival mode</h3>
+          <p>Simple tools to calm your nervous system so you lead from a clear head, not from stress. A calm owner makes better decisions and actually follows the plan.</p>
+          <ul><li>Breathing resets</li><li>Weekly planning</li><li>Energy for the long game</li></ul>
+          <p class="out">You run the school. It stops running you.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <span class="label">Your first 90 days</span>
+      <h2>January to March: <span class="gold">your first win.</span></h2>
+      <p>We'll confirm the exact targets together on your onboarding day.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Onboarding day</h3><p>A full Saturday at your dojo, in person. We set your 1-year goal, your 90-day win, your scorecard and your top 3 priorities.</p></div>
+      <div class="step"><h3>Month 1</h3><p>Weekly meeting running. Bring a Friend day on the calendar. Every lead answered in 5 minutes with AI follow-up.</p></div>
+      <div class="step"><h3>Month 2</h3><p>Sharpen the trial-to-member conversation. Reach out to local schools and book an event.</p></div>
+      <div class="step"><h3>Month 3</h3><p>Review the numbers, celebrate the wins, and plan your next quarter together.</p></div>
+    </div>
+    <div class="expire"><span>🎯</span><span>Proposed 90-day win: <b>85 active students by March 31</b> and your best month ever.</span></div>
+  </section>
+
+  <section id="offer">
+    <div class="sec-head">
+      <span class="label">Your plan</span>
+      <h2>Monthly coaching. <span class="gold">Starting January.</span></h2>
+    </div>
+    <div class="offer">
+      <div class="stack">
+        <span class="tag">2027</span>
+        <h3>Monthly Coaching</h3>
+        <div class="rows">
+          <div><span>Full-day onboarding at your dojo</span><span>Included</span></div>
+          <div><span>Weekly 1-on-1 coaching</span><span>Included</span></div>
+          <div><span>First weekly team meetings run with you</span><span>Included</span></div>
+          <div><span>Scorecard, 90-day plan and AI follow-up</span><span>Included</span></div>
+          <div><span>Support between sessions</span><span>Included</span></div>
+        </div>
+        <div class="price-line"><b>$1,000</b><span>per month</span></div>
+        <p class="split">3-month minimum · first payment due by December 15</p>
+        <a class="cta pay" href="#">Pay $1,000 and lock in January →</a>
+        <span class="cta-meta">Cards, Apple Pay, Klarna, Cash App Pay</span>
+      </div>
+      <div class="side">
+        <div class="box">
+          <h4>Save $500: pay for the quarter</h4>
+          <p>Cover January to March in one payment of $2,500 instead of $3,000. <a class="pay-quarter" href="#" style="color:var(--gold)">Pay for the quarter</a>.</p>
+        </div>
+        <div class="box">
+          <h4>Onboarding day</h4>
+          <p>A Saturday at your dojo, about 5 to 6 hours. Pick the date that works for you: December 19, January 9 or January 16.</p>
+        </div>
+        <div class="box">
+          <h4>Everything stays private</h4>
+          <p>We both sign a short mutual NDA. Your students, families and numbers stay confidential, and everything we build is yours to keep.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <span class="label">How it works</span>
+      <h2>Four steps <span class="gold">to get started.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Pay</h3><p>Secure checkout by Stripe, by December 15. You get a receipt by email right away.</p></div>
+      <div class="step"><h3>Sign the NDA</h3><p>A short mutual NDA that protects your school's information and my methods.</p></div>
+      <div class="step"><h3>Send your numbers</h3><p>Your MyStudio export (leads, trials, memberships, revenue) and the plan you made, so we start with real data.</p></div>
+      <div class="step"><h3>Onboarding day</h3><p>We meet at your dojo and build the plan together. Weekly coaching starts right after.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <span class="label">Questions</span>
+      <h2>Questions, <span class="gold">answered.</span></h2>
+    </div>
+    <div class="faq">
+      <details><summary>When does coaching start?</summary><p>Your first payment by December 15 locks in your spot. We do the onboarding day on the date you pick, and weekly coaching starts in January.</p></details>
+      <details><summary>Why a 3-month minimum?</summary><p>Because real change takes a full quarter. The first 90 days are where we build the rhythm and get your first win.</p></details>
+      <details><summary>Who should be at the onboarding day?</summary><p>You, plus anyone who helps run the school, like your head instructor or front desk. The more of your team is in the room, the faster the plan sticks.</p></details>
+      <details><summary>What do I need to bring?</summary><p>Your MyStudio export, the plan you already made, and an honest look at where things are. I'll bring the agenda, the whiteboard and the structure.</p></details>
+      <details><summary>Do I need to be technical for the AI part?</summary><p>No. I set it up with you step by step, and a person approves every message before it goes out.</p></details>
+      <details><summary>What happens after the first 3 months?</summary><p>We review your results together and decide on your next quarter. Whatever you decide, you keep everything we built.</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <span class="label">Your 2027 starts now</span>
+    <h2>100 students. One rhythm. <span class="gold">Let's go.</span></h2>
+    <p>You've already done the hard part: building a school families trust. Now let's build the system that potentially grows it to 100 students and beyond.</p>
+    <div class="cta-block">
+      <a class="cta pay" href="#">Lock in your spot: $1,000 →</a>
+      <span class="cta-meta">First month · Due by December 15 · Secure checkout by Stripe</span>
+    </div>
+    <div class="ps">
+      <p><b>P.S.</b> Pay by December 15 and pick your Saturday, and we'll start January strong instead of "after the holidays."</p>
+      <p><b>P.P.S.</b> Questions before you pay? Reply to my email or text me, and we'll sort it out.</p>
+    </div>
+  </section>
+
+  <footer>Esteban Baez Coaching Dojo · Regrowth Agency LLC · estebanbaez.com</footer>
+</div>
+<script>
+  // Stripe Payment Links: Monthly ($1,000/mo, the main CTA) and Quarter ($2,500).
+  const PAY_LINK = "https://buy.stripe.com/8x23cwcawafAeVYd1u5os02";
+  const QUARTER_LINK = "https://buy.stripe.com/8x25kE3E09bw8xA4uY5os00";
+  // Optional video: paste a YouTube or Loom embed URL here. Leave empty to hide it.
+  const VIDEO_EMBED = "";
+
+  document.querySelectorAll(".pay").forEach(a => { a.href = PAY_LINK; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll(".pay-quarter").forEach(a => { a.href = QUARTER_LINK; a.target = "_blank"; a.rel = "noopener"; });
+  if (VIDEO_EMBED) {
+    const box = document.getElementById("video");
+    const f = document.createElement("iframe");
+    f.src = VIDEO_EMBED; f.title = "Message from Esteban"; f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true;
+    box.appendChild(f); box.hidden = false;
+  }
+</script>
+</body>
+</html>
